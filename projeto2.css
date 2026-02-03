@@ -1,0 +1,186 @@
+
+*   {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Montserrat", sans-serif;
+}
+
+header {
+    margin-top: 50px;
+    margin-left: 100px;
+    word-spacing: 30px;
+}
+
+.primeira {
+    font-weight: 600;
+    font-size: 24px;
+    line-height: 100%;
+    color: #989d9c;
+    cursor: pointer;
+} 
+
+.segunda {
+    font-weight: 600;
+    font-size: 24px;
+    line-height: 100%;
+    color: #989d9c;
+    cursor: pointer;
+    
+}
+
+.terceira {
+    font-weight: 600;
+    font-size: 24px;
+    line-height: 100%;
+    color: #989d9c;
+    cursor: pointer;
+}
+
+.quarta {
+    font-weight: 600;
+    font-size: 24px;
+    line-height: 100%;
+    color: #989d9c;
+    cursor: pointer;
+}
+
+.quinta {
+    font-weight: 600;
+    font-size: 24px;
+    line-height: 100%;
+    color: #989d9c;
+    cursor: pointer;
+}
+
+.botao1 {
+    width: 130px;
+    height: 41px;
+    border:none ;
+    border-radius: 20.5px;
+    background: #665ae1;
+    font-weight: 600;
+    font-size: 24px;
+    line-height: 100%;
+    color: #ffff;
+    cursor: pointer;
+}
+
+.divimg {
+    display: inline-block;
+    margin-top: 150px;
+}
+
+div {
+    display: inline-block;
+    margin-left: 150px;
+   
+}
+
+h1 {
+    width: 513px;
+    height: 122px;
+    font-weight: 900;
+    font-size: 100px;
+    line-height: 100%;
+    color: #515151;
+    margin-bottom: 1px;
+    position: static;
+}
+
+h2 {
+    width: 448px;
+    height: 71px;
+    font-weight: 500;
+    font-size: 58px;
+    line-height: 100%;
+    color: #515151;
+    margin-bottom: 20px;
+    position: static;
+    
+}
+
+p {
+    width: 515px;
+    height: 87px;
+    font-weight: 400;
+    font-size: 24px;
+    line-height: 100%;
+    margin-bottom: 150px;
+    color: #848484;
+    position: static;
+
+}
+
+button {
+    width: 239px;
+    height: 64px;
+    border: none;
+    border-radius: 50.5px;
+    background: #adff00;
+    font-weight: 700;
+    font-size: 28px;
+    line-height: 100%;
+    color: #000;
+    cursor: pointer;
+    position:static;
+    filter: drop-shadow(0px 4px 4px rgb(0,0,0,0.25));
+
+}
+
+@media screen and (max-width:800px) {
+    
+    header {
+        display: none;
+    }
+
+    p{
+        display: none;
+    }
+
+
+
+    .divimg {
+
+        display: block;
+        position:fixed;
+        margin: 180px 150px 80px 50px;
+    }
+
+    div {
+        position: absolute;
+        margin-top: 700px;
+        text-align: center;
+        margin-left: 100px;
+       
+    }
+
+   h2 {
+    position: absolute;
+    margin-left: 15px;
+   }
+
+   button {
+    position: absolute;
+    margin-top: 100px;
+    right:160px;
+   
+   }
+    
+
+   
+
+
+    
+    
+
+}
+
+
+
+
+
+
+
+
+
